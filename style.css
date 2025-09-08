@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(235, 235, 235);
+}    
+
+.navbar{
+    display: flex;
+    margin-left: 4vh;
+    width: 95%;
+    height: 10vh;
+    left: 10%;
+    background-color: rgb(255, 255, 255);
+     
+}
+.navbar p{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(61, 193, 255);
+    background-color: rgb(255, 255, 255);
+    align-self: center;
+    margin-left: 5vh;
+}
+.container{
+    display: flex;
+    width: 30vh;
+    height: 30vh;
+    
+    
+}
